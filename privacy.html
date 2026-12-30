@@ -17,23 +17,18 @@
 })();
 </script>
 <!-- End Google Tag Manager (consent-gated) -->
-<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/icon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — SalesHub Cloud</title>
+<meta name="description" content="How SalesHub Cloud collects, uses, shares and protects personal data, how long we keep it, and your rights under UK GDPR.">
+<link rel="canonical" href="https://www.saleshubcloud.com/privacy">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/icon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --c-purple:#0BAEAB;--c-purple-light:#E6F7F7;--c-purple-dark:#099C99;
-  --c-teal:#5BC4C0;--c-teal-light:#E0F5F4;
-  --c-bg:#F4F5FA;--c-bg2:#EEEFF4;--c-white:#FFFFFF;
-  --c-border:#E6E6E8;--c-border2:#D5D5DA;
-  --c-text:#2F2B3D;--c-text2:#444050;--c-text3:#8A8D93;
-  --ff:'Public Sans',sans-serif;
-}
+:root{--c-purple:#0BAEAB;--c-purple-light:#E6F7F7;--c-purple-dark:#099C99;--c-teal:#5BC4C0;--c-bg:#F4F5FA;--c-bg2:#EEEFF4;--c-white:#FFFFFF;--c-border:#E6E6E8;--c-border2:#D5D5DA;--c-text:#2F2B3D;--c-text2:#444050;--c-text3:#8A8D93;--ff:'Public Sans',sans-serif;}
 [data-theme="dark"]{
   --c-bg:#28243D;--c-bg2:#312D4B;--c-white:#312D4B;--c-surface:#3D3759;
   --c-border:#4A4458;--c-border2:#534D6C;
@@ -60,104 +55,55 @@ html,body{transition:background-color .25s ease,color .25s ease;}
 .theme-toggle-fixed{position:fixed;top:1rem;right:1rem;z-index:300;box-shadow:0 4px 12px rgba(58,53,65,0.15);}
 
 html{scroll-behavior:smooth}
-body{background:var(--c-bg);color:var(--c-text);font-family:var(--ff);font-size:16px;line-height:1.7;overflow-x:hidden;}
+body{background:var(--c-bg);color:var(--c-text);font-family:var(--ff);line-height:1.7;overflow-x:hidden;}
 a{color:var(--c-purple);text-decoration:none;}
 a:hover{text-decoration:underline;}
-
 nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(244,245,250,0.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--c-border);}
 .nav-inner{max-width:1160px;margin:0 auto;padding:0 2rem;height:64px;display:flex;align-items:center;justify-content:space-between;}
 .nav-logo{font-size:1.1rem;font-weight:600;color:var(--c-text);letter-spacing:-0.03em;display:flex;align-items:center;gap:0.5rem;text-decoration:none;}
 .nav-logo-mark{width:32px;height:32px;border-radius:6px;background:var(--c-purple);display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.85rem;font-weight:600;}
-.nav-back{font-size:0.875rem;color:var(--c-text2);font-weight:500;display:flex;align-items:center;gap:0.4rem;}
-.nav-back:hover{color:var(--c-purple);}
-
+.btn-cta{padding:0.5rem 1.2rem;background:var(--c-purple);color:#fff;border-radius:8px;font-size:0.875rem;font-weight:500;text-decoration:none;}
 .legal-hero{padding:8rem 2rem 3rem;background:linear-gradient(160deg,#EEEFF4,#F4F5FA);}
-.legal-hero-inner{max-width:760px;margin:0 auto;}
-.legal-tag{display:inline-flex;align-items:center;gap:0.5rem;background:var(--c-purple-light);color:var(--c-purple);border-radius:100px;padding:0.3rem 0.9rem;font-size:0.78rem;font-weight:500;margin-bottom:1.25rem;letter-spacing:0.03em;}
-.legal-h1{font-size:2.5rem;font-weight:600;letter-spacing:-0.04em;line-height:1.1;margin-bottom:0.75rem;}
-.legal-meta{font-size:0.85rem;color:var(--c-text3);font-weight:500;}
-.legal-meta strong{color:var(--c-text2);}
+.legal-eyebrow{display:inline-block;font-size:0.7rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--c-purple);background:var(--c-purple-light);padding:0.3rem 0.8rem;border-radius:100px;margin-bottom:1rem;}
+.legal-hero h1{font-size:clamp(1.8rem,4vw,3rem);font-weight:600;letter-spacing:-0.04em;margin-bottom:0.5rem;}
+.legal-meta{font-size:0.8rem;color:var(--c-text3);}
+.legal-wrap{max-width:1100px;margin:0 auto;padding:4rem 2rem 6rem;display:grid;grid-template-columns:200px 1fr;gap:4rem;align-items:start;}
+.legal-toc{position:sticky;top:5rem;}
+.toc-label{font-size:0.65rem;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--c-text3);margin-bottom:0.75rem;}
+.toc-link{display:block;font-size:0.8rem;color:var(--c-text2);padding:0.4rem 0.6rem;border-left:2px solid var(--c-border);margin-bottom:2px;transition:all 0.2s;text-decoration:none;}
+.toc-link:hover{color:var(--c-purple);border-left-color:var(--c-purple);background:var(--c-purple-light);border-radius:0 6px 6px 0;}
+.legal-body h2{font-size:1.2rem;font-weight:600;letter-spacing:-0.03em;margin:3rem 0 0.75rem;padding-top:3rem;border-top:1px solid var(--c-border);}
+.legal-body h2:first-child{margin-top:0;padding-top:0;border-top:none;}
+.legal-body h3{font-size:1rem;font-weight:500;margin:1.5rem 0 0.5rem;}
+.legal-body p{font-size:0.95rem;color:var(--c-text2);margin-bottom:1rem;}
+.legal-body ul,.legal-body ol{margin:0 0 1rem 1.2rem;}
+.legal-body li{font-size:0.95rem;color:var(--c-text2);margin-bottom:0.4rem;}
+.callout{background:var(--c-purple-light);border:1px solid var(--c-border2);border-radius:12px;padding:1.2rem 1.5rem;margin:1.5rem 0;}
+.callout p{margin:0;color:var(--c-text);font-weight:500;}
+.legal-also{background:var(--c-bg2);border-top:1px solid var(--c-border);padding:4rem 2rem;}
+.also-inner{max-width:1100px;margin:0 auto;}
+.also-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem;}
+.also-card{background:#fff;border:1px solid var(--c-border);border-radius:12px;padding:1.5rem;text-decoration:none;display:block;transition:all 0.2s;}
+.also-card:hover{border-color:var(--c-purple);transform:translateY(-2px);}
+.also-card-icon{font-size:1.5rem;margin-bottom:0.5rem;}
+.also-card-title{font-size:0.95rem;font-weight:500;color:var(--c-text);margin-bottom:0.2rem;}
+.also-card-desc{font-size:0.8rem;color:var(--c-text3);}
+footer{background:var(--c-text);padding:2rem;text-align:center;font-size:0.8rem;color:rgba(255,255,255,0.3);}
+footer a{color:rgba(255,255,255,0.3);text-decoration:none;margin:0 10px;}
+@media(max-width:768px){.legal-wrap{grid-template-columns:1fr;}.legal-toc{display:none;}.also-grid{grid-template-columns:1fr;}}
 
-.legal-body{background:var(--c-white);border-top:1px solid var(--c-border);}
-.legal-body-inner{max-width:760px;margin:0 auto;padding:3rem 2rem 5rem;}
-
-.toc{background:var(--c-bg2);border:1px solid var(--c-border);border-radius:10px;padding:1.5rem 2rem;margin-bottom:3rem;}
-.toc-title{font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--c-text3);margin-bottom:1rem;}
-.toc ol{padding-left:1.25rem;display:flex;flex-direction:column;gap:0.4rem;}
-.toc li{font-size:0.875rem;color:var(--c-text2);}
-.toc a{color:var(--c-purple);font-weight:500;}
-
-h2{font-size:1.4rem;font-weight:600;letter-spacing:-0.02em;margin:2.5rem 0 0.75rem;color:var(--c-text);}
-h3{font-size:1.05rem;font-weight:500;margin:1.5rem 0 0.5rem;color:var(--c-text);}
-p{margin-bottom:1rem;color:var(--c-text2);font-size:0.95rem;line-height:1.75;}
-ul,ol{margin:0.5rem 0 1rem 1.5rem;display:flex;flex-direction:column;gap:0.4rem;}
-li{color:var(--c-text2);font-size:0.95rem;line-height:1.65;}
-.divider{height:1px;background:var(--c-border);margin:2.5rem 0;}
-.highlight-box{background:var(--c-purple-light);border:1px solid rgba(58,53,65,0.2);border-radius:12px;padding:1.25rem 1.5rem;margin:1.5rem 0;}
-.highlight-box p{color:var(--c-purple);margin:0;font-size:0.9rem;}
-
-
-
-
-
-
-
-
-/* ── FOOTER FULL ── */
-footer{background:var(--c-white);border-top:1px solid var(--c-border);padding:3rem 2rem 2rem;}
-.footer-inner{max-width:1160px;margin:0 auto;}
-.footer-top{display:grid;grid-template-columns:280px 1fr;gap:4rem;margin-bottom:2.5rem;}
-@media(max-width:860px){.footer-top{grid-template-columns:1fr;gap:2rem;}}
-.footer-logo-row{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.75rem;}
-.footer-logo-mark{width:32px;height:32px;border-radius:6px;background:var(--c-purple);display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.85rem;font-weight:600;flex-shrink:0;}
-.footer-logo-text{font-size:1rem;font-weight:600;color:var(--c-text);letter-spacing:-0.02em;}
-.footer-tagline{font-size:0.825rem;color:var(--c-text3);line-height:1.6;margin-bottom:1.25rem;}
-.footer-social{display:flex;gap:0.5rem;flex-wrap:wrap;}
-.social-btn{width:34px;height:34px;border-radius:8px;background:var(--c-bg2);border:1px solid var(--c-border);display:flex;align-items:center;justify-content:center;color:var(--c-text3);transition:background .15s,color .15s,border-color .15s;}
-.social-btn:hover{background:var(--c-purple-light);color:var(--c-purple);border-color:var(--c-border2);}
-.footer-nav-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;}
-@media(max-width:580px){.footer-nav-cols{grid-template-columns:1fr 1fr;}}
-.footer-col{display:flex;flex-direction:column;gap:0.5rem;}
-.footer-col-title{font-size:0.72rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--c-text3);margin-bottom:0.25rem;}
-.footer-col a{font-size:0.85rem;color:var(--c-text2);font-weight:500;transition:color .15s;}
-.footer-col a:hover{color:var(--c-purple);}
-.footer-bottom{border-top:1px solid var(--c-border);padding-top:1.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;}
-.footer-copy{font-size:0.78rem;color:var(--c-text3);}
-.footer-payment{display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;}
-.footer-payment-label{font-size:0.72rem;color:var(--c-text3);font-weight:600;letter-spacing:0.04em;text-transform:uppercase;margin-right:0.25rem;}
-.payment-badge{display:inline-flex;align-items:center;justify-content:center;border-radius:5px;overflow:hidden;border:1px solid var(--c-border);background:var(--c-white);padding:2px 4px;height:26px;}
-.stripe-badge{padding:3px 8px;background:#f6f9fc;}
-.stripe-badge svg{height:16px;width:auto;}
-
-
-.nav-logo{display:flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap;flex-shrink:0;}
-.nav-logo-text{font-size:1rem;font-weight:600;color:#2F2B3D;letter-spacing:-0.02em;white-space:nowrap;}
-.burger{display:none;flex-direction:column;justify-content:center;gap:5px;cursor:pointer;padding:8px;background:none;border:none;flex-shrink:0;}
-.burger span{display:block;width:22px;height:2px;background:var(--c-text);border-radius:2px;transition:transform .2s,opacity .2s;}
-.burger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
-.burger.open span:nth-child(2){opacity:0;}
-.burger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
-.mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:rgba(244,245,250,0.98);backdrop-filter:blur(14px);border-bottom:1px solid var(--c-border);padding:1rem 1.5rem 1.5rem;z-index:99;flex-direction:column;gap:0;box-shadow:0 4px 20px rgba(58,53,65,0.1);}
-.mobile-menu.open{display:flex!important;}
-.mobile-menu a{display:block;padding:0.9rem 0;font-size:0.95rem;font-weight:600;color:var(--c-text2);text-decoration:none;border-bottom:1px solid var(--c-border);}
-.mobile-menu a:last-child{border-bottom:none;}
-.mobile-menu a:hover{color:var(--c-purple);}
-.mob-cta-wrap{display:flex;flex-direction:column;gap:0.75rem;margin-top:1rem;}
-.mob-btn-primary{background:var(--c-purple);color:white;border-radius:10px;padding:0.85rem;text-align:center;font-weight:500;font-size:0.95rem;text-decoration:none;display:block;}
-.mob-btn-secondary{background:white;color:#2F2B3D;border-radius:10px;padding:0.75rem;text-align:center;font-weight:600;font-size:0.95rem;border:1.5px solid #D5D5DA;text-decoration:none;display:block;}
-.cookie-banner{position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);z-index:9999;background:#fff;border:1.5px solid #D5D5DA;border-radius:16px;box-shadow:0 8px 32px rgba(58,53,65,0.18);padding:1.25rem 1.5rem;max-width:520px;width:calc(100% - 2rem);display:flex;align-items:center;gap:1.25rem;animation:slideUp .35s ease;}
-@keyframes slideUp{from{transform:translateX(-50%) translateY(20px);opacity:0;}to{transform:translateX(-50%) translateY(0);opacity:1;}}
-.cookie-banner.hidden{display:none;}
-.cookie-text{font-size:0.82rem;color:#444050;line-height:1.55;flex:1;}
-.cookie-text a{color:#0BAEAB;font-weight:600;}
-.cookie-btns{display:flex;gap:0.5rem;flex-shrink:0;}
-.cookie-accept{background:#0BAEAB;color:#fff;border:none;border-radius:8px;padding:0.5rem 1.1rem;font-size:0.82rem;font-weight:500;cursor:pointer;white-space:nowrap;}
-.cookie-decline{background:#EEEFF4;color:#444050;border:1px solid #D5D5DA;border-radius:8px;padding:0.5rem 0.9rem;font-size:0.82rem;font-weight:600;cursor:pointer;white-space:nowrap;}
-@media (max-width:768px){.nav-links{display:none!important;}.nav-right{display:none!important;}.burger{display:flex!important;}.nav-inner{padding:0 1rem!important;}.nav-logo-text{font-size:0.875rem;}.cookie-banner{flex-direction:column;align-items:flex-start;}.cookie-btns{width:100%;}.cookie-accept,.cookie-decline{flex:1;text-align:center;}}
+[data-theme="dark"] .legal-hero{background:#312D4B;}
+[data-theme="dark"] .also-card{background:#3D3759;}
+[data-theme="dark"] .also-card-title{color:var(--c-text);}
+.legal-body table{width:100%;border-collapse:collapse;margin:0 0 1rem;font-size:0.875rem;}
+.legal-body th,.legal-body td{text-align:left;padding:0.6rem 0.75rem;border-bottom:1px solid var(--c-border);color:var(--c-text2);vertical-align:top;}
+.legal-body .table-wrap{overflow-x:auto;}
+@media(max-width:800px){.legal-wrap>*{min-width:0;}}
+@media(max-width:600px){nav .btn-cta{white-space:nowrap;font-size:0.8rem;padding:0.5rem 0.8rem;}.theme-toggle-fixed{top:auto!important;bottom:16px!important;}}
 </style>
 <!-- schema.org JSON-LD injected by PublishOS audit -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SalesHub Cloud","url":"https://saleshubcloud.com","description":"AI-driven sales intelligence platform. Pipeline management, lead scoring, and CRM automation for UK sales teams.","areaServed":"GB","contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"hello@saleshubcloud.com","areaServed":"GB"},"sameAs":["https://twitter.com/SalesHubCloud"],"parentOrganization":{"@type":"Organization","name":"Zayn Productions Ltd","url":"https://www.zaynit.com"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SalesHub Cloud","url":"https://saleshubcloud.com","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"AI that works the pipeline for you \u2014 scoring leads, flagging risks, automating follow-ups. Built for UK B2B sales teams.","offers":{"@type":"Offer","priceCurrency":"GBP","price":"59.00","url":"https://saleshubcloud.com/pricing"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SalesHub Cloud","url":"https://www.saleshubcloud.com","description":"AI-driven sales intelligence platform. Pipeline management, lead scoring, and CRM automation for UK sales teams.","areaServed":"GB","contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"hello@saleshubcloud.com","areaServed":"GB"},"sameAs":["https://twitter.com/SalesHubCloud"],"parentOrganization":{"@type":"Organization","name":"Zayn Productions Ltd","url":"https://www.zaynit.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SalesHub Cloud","url":"https://www.saleshubcloud.com","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"AI that works the pipeline for you \u2014 scoring leads, flagging risks, automating follow-ups. Built for UK B2B sales teams.","offers":{"@type":"Offer","priceCurrency":"GBP","price":"59.00","url":"https://www.saleshubcloud.com/#pricing"}}</script>
 <!-- PostHog product analytics (consent-gated) -->
 <script>
 (function(){
@@ -186,13 +132,225 @@ footer{background:var(--c-white);border-top:1px solid var(--c-border);padding:3r
 <style id="sh-logo-css">.sh-logo{display:block;height:20px;width:auto;flex-shrink:0;color:var(--c-text,#2F2B3D);--accent:#099C99}[data-theme="dark"] .sh-logo{--accent:#0BAEAB}footer .sh-logo{height:22px}.footer-brand>.sh-logo{color:inherit;--accent:#0BAEAB}@media (max-width:600px){.sh-logo{height:18px}}</style>
 </head>
 <body>
-<nav><div class="nav-inner"><a href="index.html" class="nav-logo" style="display:flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap;flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="36 -732 7593 752" class="sh-logo" role="img" aria-label="SalesHub Cloud"><path d="M622.6 -613.8H252.3A135.2 135.2 0 0 0 252.3 -343.5H350.5" stroke="currentColor" fill="none" stroke-width="146.3" stroke-linecap="butt" stroke-linejoin="round"/><path d="M350.5 -343.5H448.7A135.2 135.2 0 0 1 448.7 -73.2H78.3" stroke="var(--accent, currentColor)" fill="none" stroke-width="146.3" stroke-linecap="butt" stroke-linejoin="round"/><path d="M906 12Q873 12 841.5 5.5Q810 -1 784.5 -17.5Q759 -34 744.0 -63.0Q729 -92 729 -136Q729 -193 753.0 -229.0Q777 -265 822.5 -285.5Q868 -306 932.5 -314.0Q997 -322 1077 -322V-355Q1077 -378 1068.0 -393.5Q1059 -409 1041.5 -417.5Q1024 -426 995 -426Q969 -426 949.5 -420.0Q930 -414 920.0 -402.5Q910 -391 910 -375V-366H750Q749 -371 749.0 -374.5Q749 -378 749 -384Q749 -431 778.5 -466.0Q808 -501 863.0 -520.0Q918 -539 996 -539Q1069 -539 1123.5 -521.0Q1178 -503 1209.5 -466.0Q1241 -429 1241 -369V-144Q1241 -127 1250.5 -117.0Q1260 -107 1274 -107H1308V-6Q1297 -1 1273.5 5.5Q1250 12 1217 12Q1183 12 1157.5 3.5Q1132 -5 1115.5 -20.5Q1099 -36 1093 -57H1086Q1067 -37 1041.5 -21.0Q1016 -5 982.5 3.5Q949 12 906 12ZM967 -101Q991 -101 1011.0 -108.0Q1031 -115 1045.5 -127.5Q1060 -140 1068.5 -158.0Q1077 -176 1077 -197V-232Q1020 -232 979.0 -224.0Q938 -216 916.0 -199.0Q894 -182 894 -156Q894 -137 903.5 -124.5Q913 -112 929.0 -106.5Q945 -101 967 -101ZM1375 0V-724H1539V0ZM1921 12Q1831 12 1768.0 -17.5Q1705 -47 1671.5 -108.0Q1638 -169 1638 -264Q1638 -357 1671.0 -418.0Q1704 -479 1766.0 -509.0Q1828 -539 1915 -539Q2001 -539 2060.5 -510.0Q2120 -481 2151.0 -421.0Q2182 -361 2182 -266V-231H1804Q1804 -189 1816.0 -160.0Q1828 -131 1853.0 -116.0Q1878 -101 1920 -101Q1945 -101 1964.0 -107.0Q1983 -113 1996.0 -124.5Q2009 -136 2016.0 -152.0Q2023 -168 2023 -188H2182Q2182 -140 2164.5 -102.5Q2147 -65 2113.0 -39.5Q2079 -14 2030.5 -1.0Q1982 12 1921 12ZM1805 -322H2015Q2015 -348 2008.5 -367.5Q2002 -387 1989.5 -400.0Q1977 -413 1959.5 -419.5Q1942 -426 1919 -426Q1883 -426 1859.0 -414.0Q1835 -402 1822.0 -379.0Q1809 -356 1805 -322ZM2508 12Q2456 12 2410.5 1.0Q2365 -10 2330.5 -31.0Q2296 -52 2276.5 -83.0Q2257 -114 2257 -155Q2257 -159 2257.0 -162.5Q2257 -166 2258 -169H2413Q2413 -167 2413.0 -164.5Q2413 -162 2413 -160Q2414 -138 2427.5 -123.5Q2441 -109 2463.0 -102.5Q2485 -96 2511 -96Q2530 -96 2551.5 -100.0Q2573 -104 2588.0 -114.0Q2603 -124 2603 -143Q2603 -164 2584.5 -175.0Q2566 -186 2535.5 -193.5Q2505 -201 2470 -208Q2435 -216 2399.5 -226.0Q2364 -236 2334.5 -253.5Q2305 -271 2287.0 -299.0Q2269 -327 2269 -370Q2269 -416 2288.5 -448.5Q2308 -481 2342.0 -501.0Q2376 -521 2420.5 -530.0Q2465 -539 2515 -539Q2561 -539 2602.5 -530.0Q2644 -521 2677.5 -502.5Q2711 -484 2730.0 -455.5Q2749 -427 2749 -389Q2749 -384 2748.5 -378.5Q2748 -373 2748 -371H2594V-379Q2594 -396 2583.0 -407.0Q2572 -418 2553.0 -424.5Q2534 -431 2511 -431Q2496 -431 2481.5 -428.5Q2467 -426 2455.0 -421.5Q2443 -417 2435.5 -409.0Q2428 -401 2428 -389Q2428 -374 2441.0 -364.5Q2454 -355 2476.5 -349.0Q2499 -343 2526 -336Q2563 -328 2604.0 -319.5Q2645 -311 2681.5 -295.5Q2718 -280 2740.5 -249.5Q2763 -219 2763 -166Q2763 -116 2743.0 -81.5Q2723 -47 2688.0 -26.5Q2653 -6 2607.0 3.0Q2561 12 2508 12ZM2874 0V-687H3053V-423H3332V-687H3511V0H3332V-277H3053V0ZM3823 12Q3738 12 3691.5 -35.0Q3645 -82 3645 -179V-527H3809V-202Q3809 -181 3814.5 -165.0Q3820 -149 3830.0 -138.0Q3840 -127 3855.5 -122.0Q3871 -117 3889 -117Q3918 -117 3940.0 -130.5Q3962 -144 3975.0 -167.5Q3988 -191 3988 -219V-527H4152V0H4017L4007 -75H4000Q3982 -49 3954.5 -29.0Q3927 -9 3893.5 1.5Q3860 12 3823 12ZM4594 12Q4543 12 4500.0 -9.0Q4457 -30 4431 -73H4424L4412 0H4278V-724H4442V-473H4448Q4464 -494 4486.5 -509.0Q4509 -524 4537.0 -531.5Q4565 -539 4597 -539Q4662 -539 4710.0 -509.0Q4758 -479 4784.0 -418.5Q4810 -358 4810 -265Q4810 -170 4784.0 -109.0Q4758 -48 4709.5 -18.0Q4661 12 4594 12ZM4543 -116Q4580 -116 4602.5 -130.5Q4625 -145 4635.0 -174.0Q4645 -203 4645 -245V-280Q4645 -323 4635.0 -352.0Q4625 -381 4602.5 -396.0Q4580 -411 4543 -411Q4516 -411 4496.5 -401.0Q4477 -391 4464.5 -373.0Q4452 -355 4446.5 -330.0Q4441 -305 4441 -275V-251Q4441 -210 4451.5 -179.5Q4462 -149 4484.5 -132.5Q4507 -116 4543 -116Z" fill="currentColor"/><path d="M5417 12Q5312 12 5239.0 -26.5Q5166 -65 5127.5 -143.5Q5089 -222 5089 -343Q5089 -522 5176.0 -610.0Q5263 -698 5418 -698Q5506 -698 5574.0 -669.5Q5642 -641 5680.5 -583.5Q5719 -526 5719 -439H5623Q5623 -499 5597.5 -538.0Q5572 -577 5526.0 -596.5Q5480 -616 5418 -616Q5346 -616 5294.0 -588.0Q5242 -560 5215.0 -501.5Q5188 -443 5188 -351V-330Q5188 -239 5215.0 -181.5Q5242 -124 5293.5 -97.0Q5345 -70 5418 -70Q5482 -70 5528.5 -89.0Q5575 -108 5600.5 -147.5Q5626 -187 5626 -247H5719Q5719 -158 5679.5 -101.0Q5640 -44 5572.0 -16.0Q5504 12 5417 12ZM5835 0V-723H5923V0ZM6276 12Q6196 12 6141.5 -17.5Q6087 -47 6058.5 -108.0Q6030 -169 6030 -263Q6030 -358 6058.5 -418.5Q6087 -479 6141.5 -508.5Q6196 -538 6276 -538Q6356 -538 6410.5 -508.5Q6465 -479 6493.0 -418.5Q6521 -358 6521 -263Q6521 -169 6493.0 -108.0Q6465 -47 6410.5 -17.5Q6356 12 6276 12ZM6276 -62Q6327 -62 6361.0 -82.0Q6395 -102 6412.5 -144.5Q6430 -187 6430 -252V-274Q6430 -340 6412.5 -382.0Q6395 -424 6361.0 -444.0Q6327 -464 6276 -464Q6225 -464 6190.5 -444.0Q6156 -424 6139.0 -382.0Q6122 -340 6122 -274V-252Q6122 -187 6139.0 -144.5Q6156 -102 6190.5 -82.0Q6225 -62 6276 -62ZM6793 12Q6717 12 6671.0 -27.0Q6625 -66 6625 -163V-526H6713V-175Q6713 -142 6721.0 -121.0Q6729 -100 6744.0 -88.0Q6759 -76 6779.5 -71.0Q6800 -66 6824 -66Q6862 -66 6894.0 -84.0Q6926 -102 6946.5 -136.5Q6967 -171 6967 -217V-526H7055V0H6984L6976 -79H6969Q6948 -47 6921.5 -27.0Q6895 -7 6862.5 2.5Q6830 12 6793 12ZM7371 12Q7306 12 7259.5 -17.0Q7213 -46 7187.5 -107.5Q7162 -169 7162 -267Q7162 -360 7188.0 -420.0Q7214 -480 7260.0 -509.0Q7306 -538 7367 -538Q7402 -538 7432.0 -530.0Q7462 -522 7485.5 -505.0Q7509 -488 7527 -460H7533V-723H7621V0H7550L7542 -75H7535Q7508 -31 7465.0 -9.5Q7422 12 7371 12ZM7392 -65Q7442 -65 7473.0 -87.0Q7504 -109 7518.5 -151.0Q7533 -193 7533 -255V-271Q7533 -325 7522.0 -362.0Q7511 -399 7492.0 -421.0Q7473 -443 7448.0 -452.0Q7423 -461 7395 -461Q7346 -461 7315.0 -441.5Q7284 -422 7269.0 -380.5Q7254 -339 7254 -273V-252Q7254 -184 7270.0 -142.5Q7286 -101 7316.5 -83.0Q7347 -65 7392 -65Z" fill="currentColor" opacity="0.62"/></svg></a><ul class="nav-links"><li><a href="index.html">Features</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="index.html#platform">Platform</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul><div class="nav-right">
-      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle theme"><span class="material-symbols-rounded theme-icon">dark_mode</span></button><button class="btn-ghost" onclick="openDemo()">Book a demo</button><button class="btn-nav" onclick="openTrial()">Start free trial</button></div><button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button></div></nav>
-<div class="cookie-banner" id="cookieBanner"><div class="cookie-text">We use cookies to improve your experience and analyse site usage. See our <a href="cookies.html">Cookie Policy</a> for details.</div><div class="cookie-btns"><button class="cookie-accept" onclick="cookieConsent(&quot;accept&quot;)">Accept all</button><button class="cookie-decline" onclick="cookieConsent(&quot;decline&quot;)">Decline</button></div></div>
-<script>(function(){var btn=document.getElementById("burgerBtn");var menu=document.getElementById("mobileMenu");if(!btn||!menu)return;btn.addEventListener("click",function(){btn.classList.toggle("open");menu.classList.toggle("open");});menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){btn.classList.remove("open");menu.classList.remove("open");});});})();</script>
+<nav><div class="nav-inner">
+  <a href="/" class="nav-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="36 -732 7593 752" class="sh-logo" role="img" aria-label="SalesHub Cloud"><path d="M622.6 -613.8H252.3A135.2 135.2 0 0 0 252.3 -343.5H350.5" stroke="currentColor" fill="none" stroke-width="146.3" stroke-linecap="butt" stroke-linejoin="round"/><path d="M350.5 -343.5H448.7A135.2 135.2 0 0 1 448.7 -73.2H78.3" stroke="var(--accent, currentColor)" fill="none" stroke-width="146.3" stroke-linecap="butt" stroke-linejoin="round"/><path d="M906 12Q873 12 841.5 5.5Q810 -1 784.5 -17.5Q759 -34 744.0 -63.0Q729 -92 729 -136Q729 -193 753.0 -229.0Q777 -265 822.5 -285.5Q868 -306 932.5 -314.0Q997 -322 1077 -322V-355Q1077 -378 1068.0 -393.5Q1059 -409 1041.5 -417.5Q1024 -426 995 -426Q969 -426 949.5 -420.0Q930 -414 920.0 -402.5Q910 -391 910 -375V-366H750Q749 -371 749.0 -374.5Q749 -378 749 -384Q749 -431 778.5 -466.0Q808 -501 863.0 -520.0Q918 -539 996 -539Q1069 -539 1123.5 -521.0Q1178 -503 1209.5 -466.0Q1241 -429 1241 -369V-144Q1241 -127 1250.5 -117.0Q1260 -107 1274 -107H1308V-6Q1297 -1 1273.5 5.5Q1250 12 1217 12Q1183 12 1157.5 3.5Q1132 -5 1115.5 -20.5Q1099 -36 1093 -57H1086Q1067 -37 1041.5 -21.0Q1016 -5 982.5 3.5Q949 12 906 12ZM967 -101Q991 -101 1011.0 -108.0Q1031 -115 1045.5 -127.5Q1060 -140 1068.5 -158.0Q1077 -176 1077 -197V-232Q1020 -232 979.0 -224.0Q938 -216 916.0 -199.0Q894 -182 894 -156Q894 -137 903.5 -124.5Q913 -112 929.0 -106.5Q945 -101 967 -101ZM1375 0V-724H1539V0ZM1921 12Q1831 12 1768.0 -17.5Q1705 -47 1671.5 -108.0Q1638 -169 1638 -264Q1638 -357 1671.0 -418.0Q1704 -479 1766.0 -509.0Q1828 -539 1915 -539Q2001 -539 2060.5 -510.0Q2120 -481 2151.0 -421.0Q2182 -361 2182 -266V-231H1804Q1804 -189 1816.0 -160.0Q1828 -131 1853.0 -116.0Q1878 -101 1920 -101Q1945 -101 1964.0 -107.0Q1983 -113 1996.0 -124.5Q2009 -136 2016.0 -152.0Q2023 -168 2023 -188H2182Q2182 -140 2164.5 -102.5Q2147 -65 2113.0 -39.5Q2079 -14 2030.5 -1.0Q1982 12 1921 12ZM1805 -322H2015Q2015 -348 2008.5 -367.5Q2002 -387 1989.5 -400.0Q1977 -413 1959.5 -419.5Q1942 -426 1919 -426Q1883 -426 1859.0 -414.0Q1835 -402 1822.0 -379.0Q1809 -356 1805 -322ZM2508 12Q2456 12 2410.5 1.0Q2365 -10 2330.5 -31.0Q2296 -52 2276.5 -83.0Q2257 -114 2257 -155Q2257 -159 2257.0 -162.5Q2257 -166 2258 -169H2413Q2413 -167 2413.0 -164.5Q2413 -162 2413 -160Q2414 -138 2427.5 -123.5Q2441 -109 2463.0 -102.5Q2485 -96 2511 -96Q2530 -96 2551.5 -100.0Q2573 -104 2588.0 -114.0Q2603 -124 2603 -143Q2603 -164 2584.5 -175.0Q2566 -186 2535.5 -193.5Q2505 -201 2470 -208Q2435 -216 2399.5 -226.0Q2364 -236 2334.5 -253.5Q2305 -271 2287.0 -299.0Q2269 -327 2269 -370Q2269 -416 2288.5 -448.5Q2308 -481 2342.0 -501.0Q2376 -521 2420.5 -530.0Q2465 -539 2515 -539Q2561 -539 2602.5 -530.0Q2644 -521 2677.5 -502.5Q2711 -484 2730.0 -455.5Q2749 -427 2749 -389Q2749 -384 2748.5 -378.5Q2748 -373 2748 -371H2594V-379Q2594 -396 2583.0 -407.0Q2572 -418 2553.0 -424.5Q2534 -431 2511 -431Q2496 -431 2481.5 -428.5Q2467 -426 2455.0 -421.5Q2443 -417 2435.5 -409.0Q2428 -401 2428 -389Q2428 -374 2441.0 -364.5Q2454 -355 2476.5 -349.0Q2499 -343 2526 -336Q2563 -328 2604.0 -319.5Q2645 -311 2681.5 -295.5Q2718 -280 2740.5 -249.5Q2763 -219 2763 -166Q2763 -116 2743.0 -81.5Q2723 -47 2688.0 -26.5Q2653 -6 2607.0 3.0Q2561 12 2508 12ZM2874 0V-687H3053V-423H3332V-687H3511V0H3332V-277H3053V0ZM3823 12Q3738 12 3691.5 -35.0Q3645 -82 3645 -179V-527H3809V-202Q3809 -181 3814.5 -165.0Q3820 -149 3830.0 -138.0Q3840 -127 3855.5 -122.0Q3871 -117 3889 -117Q3918 -117 3940.0 -130.5Q3962 -144 3975.0 -167.5Q3988 -191 3988 -219V-527H4152V0H4017L4007 -75H4000Q3982 -49 3954.5 -29.0Q3927 -9 3893.5 1.5Q3860 12 3823 12ZM4594 12Q4543 12 4500.0 -9.0Q4457 -30 4431 -73H4424L4412 0H4278V-724H4442V-473H4448Q4464 -494 4486.5 -509.0Q4509 -524 4537.0 -531.5Q4565 -539 4597 -539Q4662 -539 4710.0 -509.0Q4758 -479 4784.0 -418.5Q4810 -358 4810 -265Q4810 -170 4784.0 -109.0Q4758 -48 4709.5 -18.0Q4661 12 4594 12ZM4543 -116Q4580 -116 4602.5 -130.5Q4625 -145 4635.0 -174.0Q4645 -203 4645 -245V-280Q4645 -323 4635.0 -352.0Q4625 -381 4602.5 -396.0Q4580 -411 4543 -411Q4516 -411 4496.5 -401.0Q4477 -391 4464.5 -373.0Q4452 -355 4446.5 -330.0Q4441 -305 4441 -275V-251Q4441 -210 4451.5 -179.5Q4462 -149 4484.5 -132.5Q4507 -116 4543 -116Z" fill="currentColor"/><path d="M5417 12Q5312 12 5239.0 -26.5Q5166 -65 5127.5 -143.5Q5089 -222 5089 -343Q5089 -522 5176.0 -610.0Q5263 -698 5418 -698Q5506 -698 5574.0 -669.5Q5642 -641 5680.5 -583.5Q5719 -526 5719 -439H5623Q5623 -499 5597.5 -538.0Q5572 -577 5526.0 -596.5Q5480 -616 5418 -616Q5346 -616 5294.0 -588.0Q5242 -560 5215.0 -501.5Q5188 -443 5188 -351V-330Q5188 -239 5215.0 -181.5Q5242 -124 5293.5 -97.0Q5345 -70 5418 -70Q5482 -70 5528.5 -89.0Q5575 -108 5600.5 -147.5Q5626 -187 5626 -247H5719Q5719 -158 5679.5 -101.0Q5640 -44 5572.0 -16.0Q5504 12 5417 12ZM5835 0V-723H5923V0ZM6276 12Q6196 12 6141.5 -17.5Q6087 -47 6058.5 -108.0Q6030 -169 6030 -263Q6030 -358 6058.5 -418.5Q6087 -479 6141.5 -508.5Q6196 -538 6276 -538Q6356 -538 6410.5 -508.5Q6465 -479 6493.0 -418.5Q6521 -358 6521 -263Q6521 -169 6493.0 -108.0Q6465 -47 6410.5 -17.5Q6356 12 6276 12ZM6276 -62Q6327 -62 6361.0 -82.0Q6395 -102 6412.5 -144.5Q6430 -187 6430 -252V-274Q6430 -340 6412.5 -382.0Q6395 -424 6361.0 -444.0Q6327 -464 6276 -464Q6225 -464 6190.5 -444.0Q6156 -424 6139.0 -382.0Q6122 -340 6122 -274V-252Q6122 -187 6139.0 -144.5Q6156 -102 6190.5 -82.0Q6225 -62 6276 -62ZM6793 12Q6717 12 6671.0 -27.0Q6625 -66 6625 -163V-526H6713V-175Q6713 -142 6721.0 -121.0Q6729 -100 6744.0 -88.0Q6759 -76 6779.5 -71.0Q6800 -66 6824 -66Q6862 -66 6894.0 -84.0Q6926 -102 6946.5 -136.5Q6967 -171 6967 -217V-526H7055V0H6984L6976 -79H6969Q6948 -47 6921.5 -27.0Q6895 -7 6862.5 2.5Q6830 12 6793 12ZM7371 12Q7306 12 7259.5 -17.0Q7213 -46 7187.5 -107.5Q7162 -169 7162 -267Q7162 -360 7188.0 -420.0Q7214 -480 7260.0 -509.0Q7306 -538 7367 -538Q7402 -538 7432.0 -530.0Q7462 -522 7485.5 -505.0Q7509 -488 7527 -460H7533V-723H7621V0H7550L7542 -75H7535Q7508 -31 7465.0 -9.5Q7422 12 7371 12ZM7392 -65Q7442 -65 7473.0 -87.0Q7504 -109 7518.5 -151.0Q7533 -193 7533 -255V-271Q7533 -325 7522.0 -362.0Q7511 -399 7492.0 -421.0Q7473 -443 7448.0 -452.0Q7423 -461 7395 -461Q7346 -461 7315.0 -441.5Q7284 -422 7269.0 -380.5Q7254 -339 7254 -273V-252Q7254 -184 7270.0 -142.5Q7286 -101 7316.5 -83.0Q7347 -65 7392 -65Z" fill="currentColor" opacity="0.62"/></svg></a>
+  <a href="/trial" class="btn-cta">Start Free Trial</a>
+</div></nav>
+
+<div class="legal-hero">
+  <div class="legal-eyebrow">Legal</div>
+  <h1>Privacy Policy</h1>
+  <div class="legal-meta">Last updated: 30 December 2026 &middot; Zayn Productions Ltd &middot; Company No. 16892199</div>
+</div>
+
+<div class="legal-wrap">
+  <aside class="legal-toc">
+    <div class="toc-label">Contents</div>
+    <a href="#who-we-are" class="toc-link">1. Who we are</a>
+    <a href="#what-we-collect" class="toc-link">2. What data we collect</a>
+    <a href="#how-we-use" class="toc-link">3. How we use your data</a>
+    <a href="#legal-basis" class="toc-link">4. Legal basis for processing (UK GDPR)</a>
+    <a href="#sharing" class="toc-link">5. Who we share data with</a>
+    <a href="#retention" class="toc-link">6. How long we keep data</a>
+    <a href="#your-rights" class="toc-link">7. Your rights under UK GDPR</a>
+    <a href="#cookies" class="toc-link">8. Cookies</a>
+    <a href="#international" class="toc-link">9. International data transfers</a>
+    <a href="#security" class="toc-link">10. Security</a>
+    <a href="#contact" class="toc-link">11. Contact us</a>
+  </aside>
+  <div class="legal-body">
+    <div class="callout"><p>Plain English summary: we collect your data to provide SalesHub Cloud. We don't sell it. We use the third-party services listed below. You can ask to see, correct or delete your data at any time.</p></div>
+
+    <h2 id="who-we-are">1. Who we are</h2>
+    <p>SalesHub Cloud is operated by <strong>Zayn Productions Ltd</strong>, a company registered in England and Wales (Company No. 16892199), with registered address at 1 Alvin Street, Gloucester, England, GL1 3EJ.</p>
+    <p>We are the data controller for personal data collected through the SalesHub Cloud platform and website at www.saleshubcloud.com. For questions about your data, contact us at <a href="mailto:hello@saleshubcloud.com">hello@saleshubcloud.com</a>.</p>
+
+    
+
+    <h2 id="what-we-collect">2. What data we collect</h2>
+    <h3>Account and identity data</h3>
+    <ul>
+      <li>Full name, email address, and phone number (provided on signup)</li>
+      <li>Organisation name and role within your organisation</li>
+      <li>Hashed password (we never store passwords in plain text)</li>
+      <li>Profile photo (if uploaded)</li>
+    </ul>
+    <h3>Usage and activity data</h3>
+    <ul>
+      <li>Login timestamps, IP addresses, and device/browser information</li>
+      <li>Actions taken within the platform (audit log entries)</li>
+      <li>Feature usage patterns and session duration</li>
+    </ul>
+    <h3>Client and case data (entered by you)</h3>
+    <ul>
+      <li>Contact details, case notes, documents, and communications for your clients</li>
+      <li>This data is owned by your organisation. We process it only on your instructions as a data processor.</li>
+    </ul>
+    <h3>Communications data</h3>
+    <ul>
+      <li>Emails sent and received via the platform (stored via IMAP)</li>
+      <li>WhatsApp Business messages sent and received</li>
+      <li>SMS messages and AI call recordings/transcripts</li>
+    </ul>
+    <h3>Payment data</h3>
+    <p>We do not store payment card details. All payment processing is handled by our payment processor. We receive only transaction confirmation and subscription status.</p>
+
+    
+
+    <h2 id="how-we-use">3. How we use your data</h2>
+    <ul>
+      <li>To create and manage your SalesHub Cloud account and organisation</li>
+      <li>To provide the CRM, pipeline management, and communication features</li>
+      <li>To send you service emails (welcome, trial reminders, expiry warnings)</li>
+      <li>To provide customer support and respond to your queries</li>
+      <li>To improve and develop the platform using aggregated, anonymised usage data</li>
+      <li>To comply with legal obligations (e.g., accounting, fraud prevention)</li>
+      <li>To enforce our Terms of Service</li>
+    </ul>
+    <p>We do not use your data for advertising, and we do not sell your personal data to any third party.</p>
+
+    
+
+    <h2 id="legal-basis">4. Legal basis for processing (UK GDPR)</h2>
+    <ul>
+      <li><strong>Contract performance</strong> — processing necessary to provide the service you've signed up for</li>
+      <li><strong>Legitimate interests</strong> — security monitoring, fraud prevention, and product improvement</li>
+      <li><strong>Legal obligation</strong> — where we are required to retain records by law</li>
+      <li><strong>Consent</strong> — where we ask for your permission (e.g., marketing emails). You may withdraw consent at any time.</li>
+    </ul>
+
+    
+
+    <h2 id="sharing">5. Who we share data with</h2>
+    <p>We use the following trusted sub-processors to operate the platform. Each is contractually bound to process your data only as instructed and to maintain appropriate security:</p>
+    <ul>
+      <li><strong>Replit</strong> — cloud hosting and infrastructure (United States)</li>
+      <li><strong>Google Cloud</strong> — file and document storage (United States)</li>
+      <li><strong>Brevo (Sendinblue)</strong> — transactional email delivery (France/EU)</li>
+      <li><strong>Twilio</strong> — SMS and WhatsApp Business messaging (United States)</li>
+      <li><strong>OpenAI</strong> — AI features including GPT-4o case note formatting (United States)</li>
+      <li><strong>ElevenLabs</strong> — AI voice call generation (United States)</li>
+      <li><strong>Meta / Facebook</strong> — lead ad integration (United States)</li>
+      <li><strong>TikTok</strong> — lead ad integration (varies by region)</li>
+      <li><strong>DocsCheck</strong> — document verification (United Kingdom)</li>
+      <li><strong>IONOS</strong> — IMAP email hosting (Germany/EU)</li>
+    </ul>
+    <h3>On our marketing website</h3>
+    <p>This website (www.saleshubcloud.com) also uses:</p>
+    <ul>
+      <li><strong>Vercel</strong> &mdash; website hosting</li>
+      <li><strong>Cloudflare Turnstile</strong> &mdash; checks that contact form messages come from a person</li>
+      <li><strong>Google Tag Manager</strong> and <strong>PostHog</strong> &mdash; website analytics, only if you accept analytics cookies. PostHog session recordings hide text and anything you type.</li>
+      <li><strong>Stripe</strong> &mdash; subscription payments</li>
+      <li><strong>Seamless.AI</strong> &mdash; may be used to look up business details, such as job title and company, for people who send us an enquiry</li>
+    </ul>
+    <p>We will disclose your data to law enforcement or regulatory bodies if required to do so by law, or where we believe disclosure is necessary to protect our rights or the safety of others.</p>
+
+    
+
+    <h2 id="retention">6. How long we keep data</h2>
+    <ul>
+      <li><strong>Active accounts:</strong> data is retained for as long as your account is active</li>
+      <li><strong>Trial accounts:</strong> if you do not subscribe, account data is deleted 30 days after trial expiry</li>
+      <li><strong>Closed accounts:</strong> personal data is deleted within 90 days of account closure, except where we are required to retain it by law (e.g., financial records — 6 years under UK law)</li>
+      <li><strong>Audit logs:</strong> retained for 7 years for compliance purposes</li>
+      <li><strong>Email and communication logs:</strong> retained for the duration of the account plus 90 days</li>
+    </ul>
+
+    
+
+    <h2 id="your-rights">7. Your rights under UK GDPR</h2>
+    <p>You have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Right of access</strong> — request a copy of the personal data we hold about you</li>
+      <li><strong>Right to rectification</strong> — ask us to correct inaccurate or incomplete data</li>
+      <li><strong>Right to erasure</strong> — request deletion of your personal data in certain circumstances</li>
+      <li><strong>Right to restrict processing</strong> — ask us to pause processing your data</li>
+      <li><strong>Right to data portability</strong> — receive your data in a machine-readable format</li>
+      <li><strong>Right to object</strong> — object to processing based on legitimate interests or for direct marketing</li>
+      <li><strong>Rights related to automated decision-making</strong> — we do not make solely automated decisions with significant legal effects</li>
+    </ul>
+    <p>To exercise any of these rights, email <a href="mailto:hello@saleshubcloud.com">hello@saleshubcloud.com</a>. We will respond within 30 days. You also have the right to lodge a complaint with the <strong>Information Commissioner's Office (ICO)</strong> at <a href="https://ico.org.uk" target="_blank">ico.org.uk</a>.</p>
+
+    
+
+    <h2 id="cookies">8. Cookies</h2>
+    <p>Our website uses cookies and similar technologies. Please see our <a href="/cookies">Cookie Policy</a> for full details. Essential cookies are required for the platform to function. You can control non-essential cookies via your browser settings or our cookie banner.</p>
+
+    
+
+    <h2 id="international">9. International data transfers</h2>
+    <p>Some of our sub-processors are based outside the UK and European Economic Area (EEA), including the United States. Where we transfer personal data internationally, we ensure appropriate safeguards are in place, including:</p>
+    <ul>
+      <li>UK adequacy decisions (where applicable)</li>
+      <li>Standard Contractual Clauses (SCCs) approved by the ICO</li>
+      <li>Processor contracts with data protection obligations</li>
+    </ul>
+
+    
+
+    <h2 id="security">10. Security</h2>
+    <p>We take the security of your data seriously. Our measures include:</p>
+    <ul>
+      <li>Passwords hashed using industry-standard algorithms (bcrypt)</li>
+      <li>Session-based authentication with secure cookies</li>
+      <li>HTTPS encryption in transit for all data</li>
+      <li>Database backups with encryption at rest</li>
+      <li>API keys stored server-side only — never exposed to the frontend</li>
+      <li>Full audit logging of all user actions</li>
+      <li>Instant account disable capability (force logout of all devices)</li>
+    </ul>
+    <p>In the event of a data breach that is likely to result in risk to your rights and freedoms, we will notify you and the ICO within 72 hours as required by law.</p>
+
+    
+
+    <h2 id="contact">11. Contact us</h2>
+    <p>For any privacy-related questions, requests, or complaints:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:hello@saleshubcloud.com">hello@saleshubcloud.com</a></li>
+      <li><strong>Post:</strong> Zayn Productions Ltd, 1 Alvin Street, Gloucester, England, GL1 3EJ</li>
+    </ul>
+    <p>We aim to respond to all requests within 30 days. If you are not satisfied with our response, you have the right to <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">complain to the ICO</a>.</p>
+  </div>
+</div>
+
+<div class="legal-also"><div class="also-inner">
+  <p style="font-size:0.65rem;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--c-text3);margin-bottom:0.5rem;">Related documents</p>
+  <div class="also-grid">
+    <a href="/terms" class="also-card"><div class="also-card-icon">&#x1F4CB;</div><div class="also-card-title">Terms of Service</div><div class="also-card-desc">Our full terms of use.</div></a>
+    <a href="/refund" class="also-card"><div class="also-card-icon">&#x1F4B7;</div><div class="also-card-title">Refund Policy</div><div class="also-card-desc">When refunds apply.</div></a>
+    <a href="/cookies" class="also-card"><div class="also-card-icon">&#x1F36A;</div><div class="also-card-title">Cookie Policy</div><div class="also-card-desc">Our cookie usage explained.</div></a>
+  </div>
+</div></div>
+
+<footer>&copy; 2026 Zayn Productions Ltd &middot; Company No. 16892199 &middot; <a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/cookies">Cookies</a><a href="/contact">Contact</a>  <div class="w3w-locator" style="text-align:center;font-size:13px;opacity:0.8;padding-top:14px;line-height:1.6;">Find us: <a href="https://what3words.com/pretty.needed.chill" target="_blank" rel="noopener noreferrer" title="Our location on what3words" style="color:inherit;text-decoration:underline;">📍 ///pretty.needed.chill</a></div>
+</footer>
+<!-- Cookie consent banner -->
+<div id="cookie-banner" style="display:none;position:fixed;bottom:20px;left:20px;right:20px;max-width:520px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:18px 22px;box-shadow:0 10px 30px rgba(0,0,0,0.18);z-index:9999;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;color:#1a1a1a;line-height:1.5;">
+  <div style="margin-bottom:12px;">We use cookies to understand site traffic. Accept to allow analytics. No marketing or third-party trackers. <a href="/privacy" style="color:#0BAEAB;text-decoration:underline;">Privacy policy</a>.</div>
+  <div style="display:flex;gap:8px;justify-content:flex-end;">
+    <button onclick="__cookieDecline()" style="padding:8px 16px;background:#fff;border:1px solid #d1d5db;color:#374151;border-radius:8px;cursor:pointer;font-size:13px;font-family:inherit;">Decline</button>
+    <button onclick="__cookieAccept()" style="padding:8px 16px;background:#0BAEAB;border:none;color:#fff;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500;font-family:inherit;">Accept</button>
+  </div>
+</div>
+<script>
+(function(){
+  var key='shc_cookie_consent';
+  function showBanner(){ var el=document.getElementById('cookie-banner'); if(el) el.style.display='block'; }
+  if(localStorage.getItem(key)===null){
+    if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', showBanner); } else { showBanner(); }
+  }
+  window.__cookieAccept=function(){ var el=document.getElementById('cookie-banner'); if(el)el.style.display='none'; if(typeof __loadGTMOnAccept==='function')__loadGTMOnAccept(); };
+  window.__cookieDecline=function(){ var el=document.getElementById('cookie-banner'); if(el)el.style.display='none'; if(typeof __declineGTMConsent==='function')__declineGTMConsent(); };
+})();
+</script>
+<!-- End Cookie consent banner -->
+<script>(function(){function applyTheme(t){document.documentElement.setAttribute('data-theme',t);document.querySelectorAll('.theme-icon').forEach(function(i){i.textContent=t==='dark'?'light_mode':'dark_mode';});try{localStorage.setItem('shc_theme',t);}catch(e){}}window.toggleTheme=function(){var cur=document.documentElement.getAttribute('data-theme')||'light';applyTheme(cur==='dark'?'light':'dark');};var saved=null;try{saved=localStorage.getItem('shc_theme');}catch(e){}var sys=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';applyTheme(saved||sys);})();</script>
+<button class="theme-toggle theme-toggle-fixed" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle theme"><span class="material-symbols-rounded theme-icon">dark_mode</span></button>
 <!-- AI-engine referral beacon. Reports which assistant sent a visit to
 publishos /api/ai-referral. Stores NOTHING on the device - no cookie, no
 localStorage, no sessionStorage - so it carries no PECR consent duty. The
 reload guard reads Navigation Timing rather than writing a flag.
 Source of truth: publishos public/ai-referral.js. -->
 <script>!function(){var C="saleshubcloud",E="https://www.publishos.co.uk/api/ai-referral",H=[[/(^|\.)chatgpt\.com$/i,"ChatGPT"],[/(^|\.)chat\.openai\.com$/i,"ChatGPT"],[/(^|\.)openai\.com$/i,"ChatGPT"],[/(^|\.)perplexity\.ai$/i,"Perplexity"],[/(^|\.)gemini\.google\.com$/i,"Gemini"],[/(^|\.)copilot\.microsoft\.com$/i,"Copilot"],[/(^|\.)claude\.ai$/i,"Claude"],[/(^|\.)meta\.ai$/i,"Meta AI"],[/(^|\.)you\.com$/i,"You.com"],[/(^|\.)grok\.com$/i,"Grok"]],P=[[/chatgpt|openai/i,"ChatGPT"],[/perplexity/i,"Perplexity"],[/gemini|bard/i,"Gemini"],[/copilot/i,"Copilot"],[/claude|anthropic/i,"Claude"],[/grok/i,"Grok"]];function d(){try{var p=new URLSearchParams(location.search),k=["utm_source","ref","source"];for(var i=0;i<k.length;i++){var v=p.get(k[i]);if(v)for(var j=0;j<P.length;j++)if(P[j][0].test(v))return P[j][1]}}catch(e){}if(document.referrer)try{var h=new URL(document.referrer).hostname;for(var n=0;n<H.length;n++)if(H[n][0].test(h))return H[n][1]}catch(e){}return null}function f(){try{var n=performance.getEntriesByType("navigation")[0];if(n&&n.type)return n.type==="navigate"}catch(e){}return true}function s(g){try{fetch(E,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({clientId:C,url:location.origin+location.pathname+location.search,referrer:document.referrer||""}),keepalive:!0,mode:"cors"})["catch"](function(){})}catch(e){}}var g=d();if(!g)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:"ai_referral",ai_engine:g,ai_landing_path:location.pathname});if(f())s(g);}();</script>
+</body></html>

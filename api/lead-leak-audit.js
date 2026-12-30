@@ -145,7 +145,7 @@ function buildDay1Followup(firstName, firm, monthly) {
 <p style="font-family:Arial,sans-serif;font-size:14.5px;line-height:1.7;color:#3A3148;margin:0 0 20px;">Yesterday we sent over your Lead Leak Audit for ${firm || 'your firm'}. The headline figure was around <strong>${fmtMonthly} a month</strong> in lost fees.</p>
 <p style="font-family:Arial,sans-serif;font-size:14.5px;line-height:1.7;color:#3A3148;margin:0 0 20px;">The fastest way to see what changes is to run your live pipeline through SalesHub Cloud for two weeks. The trial is free, no card required, and our team imports your existing leads on day one so you're seeing real data within hours.</p>
 <table><tr><td style="background:#7C6FF7;border-radius:8px;">
-<a href="https://www.saleshubcloud.com/trial.html?source=lead-leak-audit" style="display:inline-block;padding:14px 28px;font-family:Arial,sans-serif;font-size:14px;font-weight:700;color:#fff;text-decoration:none;">Start your 14-day free trial →</a>
+<a href="https://www.saleshubcloud.com/trial?source=lead-leak-audit" style="display:inline-block;padding:14px 28px;font-family:Arial,sans-serif;font-size:14px;font-weight:700;color:#fff;text-decoration:none;">Start your 14-day free trial →</a>
 </td></tr></table>
 <p style="font-family:Arial,sans-serif;font-size:13px;color:#6B6082;margin:20px 0 0;line-height:1.7;">If you'd rather see it on a screen-share first, just reply to this email and we'll set up a 20-minute walkthrough.</p>
 </td></tr>
@@ -215,6 +215,7 @@ export default async function handler(req, res) {
   } catch (e) { console.log('PublishOS failed:', e.message); }
 
   const brevoKey = process.env.BREVO_API_KEY;
+  let auditSent = false;
   if (brevoKey) {
     const auditHtml = buildAuditEmail({
       firstName, firm, ref,
@@ -223,9 +224,10 @@ export default async function handler(req, res) {
       enquiriesRaw: enquiries
     });
     try {
-      await sendEmail(brevoKey, 'hello@saleshubcloud.com', 'SalesHub Cloud', email,
+      const r = await sendEmail(brevoKey, 'hello@saleshubcloud.com', 'SalesHub Cloud', email,
         `Your Lead Leak Audit — ${'£' + result.annual.toLocaleString('en-GB')} per year`,
         auditHtml);
+      auditSent = r.ok;
     } catch (e) { console.log('Brevo audit email failed:', e.message); }
 
     if (process.env.NOTIFY_EMAIL) {
@@ -236,6 +238,9 @@ export default async function handler(req, res) {
       } catch (e) { console.log('Notify failed:', e.message); }
     }
   }
+
+  // The page tells people to check their inbox, so only say so if it went.
+  if (!auditSent) return res.status(502).json({ error: 'We could not email your audit. Please try again or email hello@saleshubcloud.com.' });
 
   // Schedule day-1 follow-up via existing email-sequence if available
   try {

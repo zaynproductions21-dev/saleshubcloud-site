@@ -32,10 +32,10 @@ export default async function handler(req, res) {
       body: JSON.stringify({ secret: process.env.TURNSTILE_SECRET_KEY, response: turnstileToken })
     });
     const cfData = await cfRes.json();
-    if (!cfData.success) return res.status(200).json({ ok: true, ref: 'SHC-000000' });
+    if (!cfData.success) return res.status(403).json({ error: 'The security check failed. Please try again or email hello@saleshubcloud.com.' });
   } catch (e) {
     console.log('Turnstile verification failed:', e.message);
-    return res.status(200).json({ ok: true, ref: 'SHC-000000' });
+    return res.status(503).json({ error: 'The security check is unavailable. Please try again or email hello@saleshubcloud.com.' });
   }
 
   const cName = name || '';
@@ -67,12 +67,14 @@ export default async function handler(req, res) {
   }
 
   // 1. PublishOS pipeline
+  let saved = false; // true once the lead is stored or the team has been emailed
   try {
-    await fetch(PUBLISHOS + '/api/pipeline/intake', {
+    const r = await fetch(PUBLISHOS + '/api/pipeline/intake', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Origin': ORIGIN },
       body: JSON.stringify({ name: cName, email: cEmail, company: enriched.company || cCompany, phone: phone || '', jobTitle: enriched.job_title || '', product: 'saleshubcloud', source: type || 'contact-form', notes: cMsg })
     });
+    saved = r.ok || r.status === 409; // 409 = already on file
   } catch(e) { console.log('PublishOS failed:', e.message); }
 
   const brevoKey = process.env.BREVO_API_KEY;
@@ -90,10 +92,12 @@ export default async function handler(req, res) {
       try {
         const eRows = Object.keys(enriched).length > 0 ? `<tr><td colspan=2 style="font-weight:700;color:#7C6FF7;padding:8px 0;">Seamless.ai</td></tr><tr><td>Job Title:</td><td>${enriched.job_title||'-'}</td></tr><tr><td>Company Size:</td><td>${enriched.company_size||'-'}</td></tr><tr><td>Industry:</td><td>${enriched.industry||'-'}</td></tr>` : '';
         const notifyHtml = `<div style="font-family:Arial;max-width:600px;"><div style="background:#7C6FF7;padding:1rem 1.5rem;border-radius:8px 8px 0 0;"><h2 style="color:white;margin:0;">New enquiry [${ref}] — saleshubcloud.com</h2></div><div style="background:#F3EFF9;padding:1rem 1.5rem;border-radius:0 0 8px 8px;"><table style="font-size:14px;width:100%;"><tr><td width=140><b>Ref:</b></td><td>${ref}</td></tr><tr><td><b>Name:</b></td><td>${cName}</td></tr><tr><td><b>Email:</b></td><td>${cEmail}</td></tr><tr><td><b>Company:</b></td><td>${cCompany||'-'}</td></tr><tr><td><b>Phone:</b></td><td>${phone||'-'}</td></tr><tr><td><b>Type:</b></td><td>${type||'General'}</td></tr><tr><td><b>Message:</b></td><td>${cMsg||'-'}</td></tr>${eRows}</table></div></div>`;
-        await sendEmail(brevoKey, 'hello@saleshubcloud.com', 'SalesHub Cloud', process.env.NOTIFY_EMAIL, `[${ref}] New ${type||'enquiry'} from ${cName} — SalesHub Cloud`, notifyHtml);
+        const n = await sendEmail(brevoKey, 'hello@saleshubcloud.com', 'SalesHub Cloud', process.env.NOTIFY_EMAIL, `[${ref}] New ${type||'enquiry'} from ${cName} — SalesHub Cloud`, notifyHtml);
+        if (n.ok) saved = true;
       } catch(e) { console.log('Notify failed:', e.message); }
     }
   }
 
+  if (!saved) return res.status(502).json({ error: 'Your message did not send. Please try again or email hello@saleshubcloud.com.' });
   return res.status(200).json({ ok: true, ref });
 }
